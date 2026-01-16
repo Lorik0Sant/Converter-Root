@@ -14,5 +14,14 @@ Bash-скрипт для автоматического включения вх�
 - Включает `PermitRootLogin yes`
 - Исправляет ограничения из `sshd_config.d` (cloud-init)
 - Перезапускает SSH
-  # Как запустить скрипт
-  
+ ⚠️ Важно: скрипт интерактивный
+
+Скрипт запрашивает пароль.  
+Поэтому **НЕ ИСПОЛЬЗУЙТЕ** запуск через `curl | sudo bash`.
+
+Правильный запуск:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Lorik0Sant/Converter-Root/main/root_converterr.sh -o root_converterr.sh
+chmod +x root_converterr.sh
+sudo ./root_converterr.sh
